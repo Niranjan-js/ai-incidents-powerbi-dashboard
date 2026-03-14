@@ -1,0 +1,60 @@
+Year,Organization,Country,AI_Tool,Incident_Type,Description,Severity,Estimated_Loss_USD,Incident_ID,Industry,Root_Cause,Source
+2026,Alexey Grigorev DevOps case,Global,Claude Code,Infrastructure Deletion,AI Terraform automation destroyed production resources and DB,Critical,250000,Unknown,Unknown,Unknown,Unknown
+2026,Anthropic developer outage,Global,Claude Code,Service Outage,Claude service outage stopped developer workflows,Medium,50000,Unknown,Unknown,Unknown,Unknown
+2026,Microsoft Copilot EchoLeak research,Global,Microsoft Copilot,Data Leakage,Prompt injection allowed extraction of confidential data,High,0,Unknown,Unknown,Unknown,Unknown
+2025,Replit startup incident,USA,Replit AI Agent,Database Deletion,AI agent deleted production database and generated fake users,Critical,60000,Unknown,Unknown,Unknown,Unknown
+2025,AWS China region outage,China,Internal AI Tool,Cloud Misconfiguration,AI infrastructure modification triggered outage,Critical,500000,Unknown,Unknown,Unknown,Unknown
+2025,GitHub repository security study,Global,ChatGPT/Copilot,Security Vulnerabilities,Thousands of CWE issues found in AI generated code,High,0,Unknown,Unknown,Unknown,Unknown
+2025,Veracode AI code report,Global,Multiple LLMs,Insecure Code Generation,~45% AI generated code insecure,High,0,Unknown,Unknown,Unknown,Unknown
+2025,DevOps firewall exposure,USA,AI Agent,Network Misconfiguration,AI script opened unintended firewall ports,High,40000,Unknown,Unknown,Unknown,Unknown
+2025,SaaS Copilot bug,USA,GitHub Copilot,Data Loss,Generated code deleted user files,High,47000,Unknown,Unknown,Unknown,Unknown
+2025,AI IDE vulnerability research,Global,AI IDEs,RCE Risk,Researchers discovered remote code execution risk,High,0,Unknown,Unknown,Unknown,Unknown
+2024,Enterprise cloud bucket exposure,Global,ChatGPT,Cloud Misconfiguration,Generated scripts exposed storage buckets publicly,High,75000,Unknown,Unknown,Unknown,Unknown
+2024,Open source vulnerability analysis,Global,GitHub Copilot,Security Flaws,~30% generated snippets contained vulnerabilities,High,0,Unknown,Unknown,Unknown,Unknown
+2024,Enterprise pipeline failure,EU,Copilot,Logic Error,AI refactor broke production data pipeline,Medium,25000,Unknown,Unknown,Unknown,Unknown
+2024,Fintech authentication bug,UK,ChatGPT,Auth Vulnerability,Weak login validation created account takeover risk,High,30000,Unknown,Unknown,Unknown,Unknown
+2024,Web XSS vulnerability case,France,Copilot,XSS Vulnerability,Unsafe HTML rendering code generated,High,35000,Unknown,Unknown,Unknown,Unknown
+2024,Analytics dataset corruption,USA,ChatGPT,Data Integrity Failure,AI transformation corrupted analytics dataset,Medium,27000,Unknown,Unknown,Unknown,Unknown
+2024,Retail backend outage,Germany,Copilot,Logic Failure,AI suggested faulty caching logic,Medium,20000,Unknown,Unknown,Unknown,Unknown
+2024,Cloud automation error,USA,AI Agent,Deployment Failure,AI deployment script removed env variables,High,50000,Unknown,Unknown,Unknown,Unknown
+2024,Mobile API integration bug,Australia,Copilot,API Mapping Error,Incorrect API mapping from AI code,Low,12000,Unknown,Unknown,Unknown,Unknown
+2024,Banking logging leak,Singapore,ChatGPT,Sensitive Data Exposure,Logs generated exposed private information,High,60000,Unknown,Unknown,Unknown,Unknown
+2023,Stanford secure coding study,USA,AI Assistants,Security Study,Developers using AI produced less secure code,Medium,0,Unknown,Unknown,Unknown,Unknown
+2023,Copilot vulnerability research,Global,GitHub Copilot,Security Vulnerability,29.5% Python code vulnerable,High,0,Unknown,Unknown,Unknown,Unknown
+2023,Blockchain smart contract exploit,Global,ChatGPT,Smart Contract Bug,Generated contract had exploitable logic,Critical,120000,Unknown,Unknown,Unknown,Unknown
+2023,SQL injection case,Global,ChatGPT,SQL Injection,Unsafe SQL queries generated,High,25000,Unknown,Unknown,Unknown,Unknown
+2023,Weak randomness token generator,Canada,Copilot,Crypto Weakness,AI used insecure random number generator,Medium,10000,Unknown,Unknown,Unknown,Unknown
+2023,Mobile backend API hallucination,India,ChatGPT,API Hallucination,AI referenced nonexistent API endpoints,Low,8000,Unknown,Unknown,Unknown,Unknown
+2023,Startup server exposure,Brazil,ChatGPT,Server Misconfiguration,Debug endpoint exposed publicly,High,21000,Unknown,Unknown,Unknown,Unknown
+2023,Healthcare input validation bug,UK,ChatGPT,Input Validation Failure,AI omitted sanitation checks,Medium,18000,Unknown,Unknown,Unknown,Unknown
+2023,Game backend race condition,Japan,ChatGPT,Concurrency Bug,Async logic caused race condition,Medium,14000,Unknown,Unknown,Unknown,Unknown
+2023,AI generated test suite failure,Global,ChatGPT,Testing Failure,Generated tests missed critical edge cases,Medium,15000,Unknown,Unknown,Unknown,Unknown
+2022,Early Copilot adoption bugs,Global,GitHub Copilot,Buggy Code,Developers produced more vulnerable solutions,Medium,0,Unknown,Unknown,Unknown,Unknown
+2022,GPT Codex algorithm error,Global,GPT Codex,Logic Error,Incorrect algorithms generated,Low,5000,Unknown,Unknown,Unknown,Unknown
+2022,Infrastructure automation bug,USA,AI Script,Deployment Error,Automation script removed server configs,Medium,15000,Unknown,Unknown,Unknown,Unknown
+2022,Web framework misconfiguration,EU,Copilot,Security Misconfiguration,Unsafe framework setup suggested,Medium,12000,Unknown,Unknown,Unknown,Unknown
+2021,AI code completion reliability test,Global,ML Code Assistants,Reliability Issue,Frequent incorrect suggestions,Low,0,Unknown,Unknown,Unknown,Unknown
+2021,Prototype AI coding tool experiment,Global,ML Code Tools,Buggy Boilerplate,Generated unstable code templates,Low,0,Unknown,Unknown,Unknown,Unknown
+2020,Deep learning code autocomplete,Global,Research Tool,Security Pattern Replication,Model reproduced insecure patterns,Medium,0,Unknown,Unknown,Unknown,Unknown
+2020,DevOps automation script failure,USA,AI Script,Config Error,Incorrect server configuration generated,Medium,12000,Unknown,Unknown,Unknown,Unknown
+2019,Early ML coding assistant trial,Global,ML Assistant,Low Accuracy Code,Buggy generated boilerplate,Low,0,Unknown,Unknown,Unknown,Unknown
+2023,Samsung Electronics,South Korea,ChatGPT,Data Leak,Unknown,High,500000,AI-001,Technology,Engineers pasted confidential semiconductor source code into ChatGPT while debugging.,Public reports on Samsung ChatGPT data leak 2023
+2023,OpenAI,United States,ChatGPT,Service Vulnerability,Unknown,High,0,AI-002,Technology,Bug exposed some users' chat history titles due to Redis client issue.,OpenAI incident report Mar 2023
+2023,Stack Overflow,United States,ChatGPT,Platform Policy Incident,Unknown,Medium,0,AI-003,Technology,Temporary ban on AI‑generated answers due to inaccurate responses flooding the platform.,Stack Overflow policy announcement 2023
+2023,Amazon,United States,ChatGPT,Internal Data Risk,Unknown,Medium,100000,AI-004,Technology,Employees pasted internal code snippets into ChatGPT prompting internal warning.,Amazon internal advisory reported 2023
+2023,Apple,United States,ChatGPT,Internal Policy Restriction,Unknown,Medium,0,AI-005,Technology,Apple restricted employee use of generative AI tools due to risk of code leakage.,Apple internal policy reports 2023
+2023,Italian Data Protection Authority,Italy,ChatGPT,Regulatory Ban,Unknown,High,0,AI-006,Government,Temporary nationwide ban over privacy and data protection concerns.,Italian DPA decision 2023
+2024,Microsoft,United States,Microsoft Copilot,Prompt Injection,Unknown,High,0,AI-007,Technology,Security researchers demonstrated prompt injection attacks against Copilot integrations.,Security research publications 2024
+2023,GitHub,United States,GitHub Copilot,Insecure Code Generation,Unknown,Medium,0,AI-008,Technology,Studies found Copilot suggesting vulnerable code patterns.,Academic research on Copilot vulnerabilities
+2024,Security Researchers,Global,Multiple LLM Tools,Supply Chain Risk,Unknown,High,0,AI-009,Cybersecurity,LLMs hallucinated non‑existent packages enabling dependency confusion attacks.,Research on hallucinated packages 2024
+2024,NYU Research Study,United States,GitHub Copilot,Security Research,Unknown,Medium,0,AI-010,Education,Study showed AI coding tools may generate vulnerable code under insecure prompts.,NYU empirical security research
+2023,Open Source Community,Global,ChatGPT,Hallucinated Code,Unknown,Low,0,AI-011,Technology,ChatGPT generated non‑existent APIs and libraries causing build failures.,Developer reports and forums
+2024,Enterprise Security Teams,Global,Multiple AI Assistants,Data Leakage,Unknown,High,200000,AI-012,Cybersecurity,Corporate security reports highlighted employees leaking proprietary information via AI chats.,Enterprise security assessments 2024
+2025,Microsoft Security Research,United States,Microsoft 365 Copilot,AI Agent Risk,Unknown,High,0,AI-013,Technology,Demonstrated enterprise data exposure risks via malicious prompts.,Security research on AI agents
+2023,Google,United States,Bard AI,Incorrect Information,Unknown,Medium,100000000,AI-014,Technology,Demo produced inaccurate financial information about a company.,Alphabet market reaction Feb 2023
+2023,Samsung Electronics,South Korea,Generative AI Tools,Corporate Policy Ban,Unknown,High,0,AI-015,Technology,Company-wide ban on generative AI tools after internal data leak incidents.,Samsung internal policy 2023
+2024,Cybersecurity Community,Global,LLM Coding Assistants,Code Vulnerabilities,Unknown,Medium,0,AI-016,Cybersecurity,Large scale analysis identified thousands of vulnerabilities in AI generated code.,Academic vulnerability analysis studies
+2024,Developers Community,Global,ChatGPT,Dependency Confusion,Unknown,High,0,AI-017,Technology,AI suggested installing packages that attackers could register later.,Supply chain security research
+2023,Meta,United States,LLaMA Model,Model Leak,Unknown,Medium,0,AI-018,Technology,Initial LLaMA model weights leaked online shortly after release.,Meta LLaMA leak reports
+2024,Various Enterprises,Global,Copilot Tools,Productivity Misuse,Unknown,Medium,50000,AI-019,Technology,Employees relied on AI generated code without verification causing bugs.,Industry developer surveys
+2024,Security Researchers,Global,LLM Systems,Prompt Injection,Unknown,High,0,AI-020,Cybersecurity,Demonstrations showed attackers overriding system prompts to reveal instructions.,Prompt injection research papers
